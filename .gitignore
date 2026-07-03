@@ -1,2 +1,5 @@
-.terraform/
+.env
 *.tfvars
+.terraform/
+terraform/.terraform/
+k8s/**/secret.yaml
